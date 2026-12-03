@@ -2,4 +2,4 @@
 My Journey to Becoming a Full-Stack Developer
 
 currently working:
-https://roadmap.sh/projects/basic-html-website
+https://roadmap.sh/projects/pricing-comparison-table
